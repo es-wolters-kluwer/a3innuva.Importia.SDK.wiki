@@ -21,7 +21,7 @@ Si quieres ver cómo puedes convertir tus datos al formato de a3innuva.Importia 
 
 ## ¿Qué más ayuda necesito?
 
-Es posible que estés creando un fichero de a3innuva.Importia desde un lenguaje o tecnología que no te permite usar directamente el SDK (.net framework, .net Core, .net 5) pero necesitas validar el contenido antes de subirlo a a3innuva.Importia, para ello tienes disponible esta [aplicación de validación](https://github.com/es-wolters-kluwer/a3innuva.Importia.Validations/actions) (WPF de momento, pronto en consola .net 3.1 para todos los sistemas Windows, Linux, Mac)
+Es posible que estés creando un fichero de a3innuva.Importia desde un lenguaje o tecnología que no te permite usar directamente el SDK (.net framework, .net Core, .net 5) pero necesitas validar el contenido antes de subirlo a a3innuva.Importia, para ello tienes disponible esta [aplicación de validación](https://github.com/es-wolters-kluwer/a3innuva.Importia.Validations) (WPF de momento, pronto en consola .net 3.1 para todos los sistemas Windows, Linux, Mac)
 
 ## ¿Cómo puedo reportar errores o peticiones?
 
