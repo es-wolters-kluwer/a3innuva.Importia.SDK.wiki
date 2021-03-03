@@ -1,4 +1,4 @@
-## Objetivo 
+## Objetivo de a3innuva.Importia.SDK
 
 En Wolters Kluwer nos gusta colaborar con nuestros socios y clientes participando en todos sus retos y por eso hemos creado [a3innuva.Importia.SDK](https://github.com/es-wolters-kluwer/a3innuva.Importia.SDK) con el objetivo de facilitar las migraciones de datos desde aplicaciones on premises o las integraciones con aplicaciones cloud que no usan nuestras APIs públicas. 
 
