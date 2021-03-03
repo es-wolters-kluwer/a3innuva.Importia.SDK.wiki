@@ -39,6 +39,8 @@ En la pagina del [proyecto de a3innuva.Importa](https://github.com/es-wolters-kl
 
 Creemos que es importante mantener la compatibilidad para facilitar el desarrollo de software de nuestros socios y clientes, pero a veces es necesario realizar cambios profundos para mejorar. Cuando planifiquemos una versión que rompe con las anteriores incrementaremos el primer digito del versionado y por supuesto daremos tiempo suficiente para realizar el cambio.
 
+Puedes consultar las release notes [aquí](https://github.com/es-wolters-kluwer/a3innuva.Importia.SDK/wiki/Releases-notes).
+
 ## ¿Dónde puedo ver un ejemplo?
 
 Si quieres ver cómo puedes convertir tus datos al formato de a3innuva.Importia puedes consultar [esta aplicación de ejemplo](https://github.com/es-wolters-kluwer/TutorialA3innuvaImportia) en la que se muestra cómo crear las estructuras, validarlas, serializarlas y generar el fichero comprimido. 
