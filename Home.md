@@ -52,3 +52,7 @@ Es posible que estés creando un fichero de a3innuva.Importia desde un lenguaje 
 ## ¿Cómo puedo reportar errores o peticiones?
 
 A3innuva.Importia es un proyecto publico y colaborativo, si necesitas ponerte en contacto con nosotros puedes hacerlo usarlo los canales habituales (customer support, comerciales, etcétera) o bien participar directamente a través de los [issues](https://github.com/es-wolters-kluwer/a3innuva.Importia.SDK/issues). 
+
+## FAQ
+
+Puedes consultar el [FAQ de a3innuva.Importia](https://github.com/es-wolters-kluwer/a3innuva.Importia.SDK/wiki/FAQ)
