@@ -15,7 +15,12 @@ El [formato del fichero](https://github.com/es-wolters-kluwer/a3innuva.Importia.
 
 ## Versiones .net soportadas
 
-![](https://user-images.githubusercontent.com/79579659/109793501-04b41400-7c15-11eb-89e4-c8e4f0a90edc.png)
+| Framework version| Última versión soportada| Versiones soportadas            |
+| ---------------- |:-----------------------:| -------------------------------:|
+| .Net 5           | 5.0                     | net5.0                          |
+| .Net Standard    | 2.1                     | netstandard2.0;netstandard2.1   |
+| .Net Core        | 3.1                     | netcoreapp3.1                   |
+| .Net Framework   | 4.8                     | net4;net451;net461;net471;net48 |
 
 ## Versión de a3innuva.Importia soportada en la suite a3innuva
 
