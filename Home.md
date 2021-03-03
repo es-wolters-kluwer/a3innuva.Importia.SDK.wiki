@@ -2,10 +2,12 @@
 
 En Wolters Kluwer nos gusta colaborar con nuestros socios y clientes participando en todos sus retos y por eso hemos creado [a3innuva.Importia.SDK](https://github.com/es-wolters-kluwer/a3innuva.Importia.SDK) con el objetivo de facilitar las migraciones de datos desde aplicaciones on premises o las integraciones con aplicaciones cloud que no usan nuestras APIs públicas. 
 
-Para ello hemos definido un formato que sustituye a Suenlace y facilita la integración de datos con las aplicaciones de contabilidad de a3innuva. 
-Actualmente es posible crear un fichero de migración con datos de plan contable, asientos, facturas expedidas y facturas recibidas, pronto el tipo de entidades disponibles ira creciendo. 
+Para ello hemos definido un formato de fichero que sustituye a Suenlace y facilita la integración de datos con las aplicaciones de contabilidad de a3innuva. 
+Actualmente es posible crear un fichero de migración con datos de plan contable (cuentas y niveles), asientos, facturas expedidas y facturas recibidas, pronto el tipo de entidades disponibles crecera para facilitar el salto a la suite a3Innuva desde las aplicaciones de terceros. 
 
-## Contenido
+El formato del fichero a3innuva se compone de una cabecera con información común relativa al tipo de importación, su origen, la versión de la suite, la empresa destino, el ejercicio fiscal y opcionalmente el fichero o ruta de la información usada como fuente y una lista de entidades. La estructura del fichero es de tipo json y hay que tener en cuenta que aunque el fichero a3innuva.Importia usa lenguaje moderno esta pensado para escenarios similares a los de Suenlace para facilitar la transición, por lo que aparecen algunos campos que sirven para mantener la coherencia a la hora de migrar la información. 
+
+## Contenido del SDK
 * [Definición de estructuras](https://www.nuget.org/packages/a3innuva.Importia.SDK.Interfaces/) en .net. 
 * Configuración de la [serialización](https://www.nuget.org/packages/a3innuva.Importia.SDK.Serialization/).
 * [Validaciones](https://www.nuget.org/packages/a3innuva.Importia.SDK.Implementations/) necesarias.
