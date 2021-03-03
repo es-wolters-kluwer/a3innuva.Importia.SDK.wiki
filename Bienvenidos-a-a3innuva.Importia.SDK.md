@@ -11,9 +11,24 @@ Actualmente es posible crear un fichero de migración con datos de plan contable
 * [Validaciones](https://www.nuget.org/packages/a3innuva.Importia.SDK.Implementations/) necesarias.
 * Conjunto de [extensiones](https://www.nuget.org/packages/a3innuva.Importia.SDK.Extensions/) para facilitar la creación del fichero.
 
-## Versiones soportadas
+## Versiones .net soportadas
 
 ![](https://user-images.githubusercontent.com/79579659/109793501-04b41400-7c15-11eb-89e4-c8e4f0a90edc.png)
+
+## Versión de a3innuva.Importia soportada en la suite a3innuva
+
+* a3innuva.Importia.SDK.Interfaces - 2.8.1
+* a3innuva.Importia.SDK.Implementation - 2.8.1
+* a3innuva.Importia.SDK.Serialization - 2.8.1
+* a3innuva.Importia.SDK.Extensions - 2.8.1
+
+Cuando generes un fichero a3innuva.Importia es importante que lo hagas usando la versión soportada en la suite para garantizar la compatibilidad y que tu información es importada correctamente en la contabilidad.
+
+## ¿Cómo puedo conocer los cambios y nuevas funcionalidades?
+
+En la pagina del [proyecto de a3innuva.Importa](https://github.com/es-wolters-kluwer/a3innuva.Importia.SDK/projects/1) podrás seguir el estado de las nuevas funcionalidades y correcciones de bugs que estamos realizando. Cuando lancemos una nueva versión publicaremos un aviso en la wiki. 
+
+Creemos que es importante mantener la compatibilidad para facilitar el desarrollo de software de nuestros socios y clientes, pero a veces es necesario realizar cambios profundos para mejorar. Cuando planifiquemos una versión que rompe con las anteriores incrementaremos el primer digito del versionado y por supuesto daremos tiempo suficiente para realizar el cambio.
 
 ## ¿Dónde puedo ver un ejemplo?
 
