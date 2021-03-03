@@ -6,10 +6,14 @@ Para ello hemos definido un formato que sustituye a Suenlace y facilita la integ
 Actualmente es posible crear un fichero de migración con datos de plan contable, asientos, facturas expedidas y facturas recibidas, pronto el tipo de entidades disponibles ira creciendo. 
 
 ## Contenido
-* [Definición de estructuras](https://www.nuget.org/packages/a3innuva.Importia.SDK.Interfaces/) en .net (versiones desde 4.5 .net Framework hasta .net 5). 
+* [Definición de estructuras](https://www.nuget.org/packages/a3innuva.Importia.SDK.Interfaces/) en .net. 
 * Configuración de la [serialización](https://www.nuget.org/packages/a3innuva.Importia.SDK.Serialization/).
 * [Validaciones](https://www.nuget.org/packages/a3innuva.Importia.SDK.Implementations/) necesarias.
 * Conjunto de [extensiones](https://www.nuget.org/packages/a3innuva.Importia.SDK.Extensions/) para facilitar la creación del fichero.
+
+## Versiones soportadas
+
+![](https://user-images.githubusercontent.com/79579659/109793501-04b41400-7c15-11eb-89e4-c8e4f0a90edc.png)
 
 ## ¿Dónde puedo ver un ejemplo?
 
