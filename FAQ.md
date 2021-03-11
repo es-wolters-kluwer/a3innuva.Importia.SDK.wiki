@@ -1,5 +1,5 @@
 ### ¿Puedo generar el fichero a3innuva.Importia desde cualquier otro lenguaje?
-Se puede generar el fichero desde cualquier lenguaje ya que el resultado es un json del que se valida la estructura.  
+Se puede generar el fichero desde cualquier lenguaje ya que el resultado es un json del que se valida la estructura. Puedes usar la [herramienta de validación](https://github.com/es-wolters-kluwer/a3innuva.Importia.Validations/releases) para comprobar que el fichero generado es correcto.
 
 ### ¿Comó puedo informar el tipo de IVA/IGIC en las facturas? 
 
