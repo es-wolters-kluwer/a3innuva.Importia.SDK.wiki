@@ -1,3 +1,4 @@
+* Versión 2.11.1 29/04/2021 : Validación del tipo de importacion y si contenido.
 * Versión 2.11.0 29/04/2021 : Cuenta de contrapartida en las lineas de factura.
 * Versión 2.10.0 06/04/2021 : Marca de contabilización para vencimientos.
 * Versión 2.09.0 12/03/2021 : Desglose de vencimientos en la factura.
