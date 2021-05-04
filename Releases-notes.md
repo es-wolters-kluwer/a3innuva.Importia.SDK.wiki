@@ -1,3 +1,4 @@
+* Versión 2.11.2 04/05/2021 : El campo baseAccount ahora se llama CounterPart. Se añade el campo CounterPartDescription.
 * Versión 2.11.1 30/04/2021 : Validación del tipo de importacion y si contenido.
 * Versión 2.11.0 29/04/2021 : Cuenta de contrapartida en las lineas de factura.
 * Versión 2.10.0 06/04/2021 : Marca de contabilización para vencimientos.
