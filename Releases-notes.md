@@ -1,3 +1,4 @@
+* Versión 2.12.1 29/09/2021 : Añadidas validaciones en el formato de las fechas
 * Versión 2.12.0 03/09/2021 : Se añade nuevo tipo de origen de importación (A3Factura)
 * Versión 2.11.3 16/07/2021 : Serialización segura al usar el nuget a3innuva.importia.Serialization.
 * Versión 2.11.2 04/05/2021 : El campo baseAccount ahora se llama CounterPart. Se añade el campo CounterPartDescription.
