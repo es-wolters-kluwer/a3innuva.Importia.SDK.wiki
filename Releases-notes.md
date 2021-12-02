@@ -1,3 +1,4 @@
+* Versión 2.12.2 02/12/2021 : Corregido un error en el formato del nombre de assembly en el a3innuvaSerializationBinder para las opciones por defecto de serialización
 * Versión 2.12.1 29/09/2021 : Añadidas validaciones en el formato de las fechas
 * Versión 2.12.0 03/09/2021 : Se añade nuevo tipo de origen de importación (A3Factura)
 * Versión 2.11.3 16/07/2021 : Serialización segura al usar el nuget a3innuva.importia.Serialization.
