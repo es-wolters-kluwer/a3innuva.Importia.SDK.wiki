@@ -1,3 +1,4 @@
+* Versión 2.14.1 22/12/2021 : Fix validaciones de los datos adicionales de las facturas (Los documentos inicial y final pueden ser nulos).
 * Versión 2.14.0 14/12/2021 : Añadidos los datos adicionales de las facturas.
 * Versión 2.13.0  03/12/2021 : Añadido soporte para .net6.0, desechado soporte para .netFramework4.0
 * Versión 2.12.2 02/12/2021 : Corregido un error en el formato del nombre de assembly en el a3innuvaSerializationBinder para las opciones por defecto de serialización
