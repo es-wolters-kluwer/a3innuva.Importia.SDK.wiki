@@ -27,10 +27,10 @@ El [formato del fichero](https://github.com/es-wolters-kluwer/a3innuva.Importia.
 
 | Paquete                              | Versión                 | 
 | ------------------------------------ |:-----------------------:| 
-| a3innuva.Importia.SDK.Interfaces     | 2.14.0                   | 
-| a3innuva.Importia.SDK.Implementation | 2.14.0                   | 
-| a3innuva.Importia.SDK.Serialization  | 2.14.0                   | 
-| a3innuva.Importia.SDK.Extensions     | 2.14.0                   | 
+| a3innuva.Importia.SDK.Interfaces     | 2.14.1                   | 
+| a3innuva.Importia.SDK.Implementation | 2.14.1                   | 
+| a3innuva.Importia.SDK.Serialization  | 2.14.1                   | 
+| a3innuva.Importia.SDK.Extensions     | 2.14.1                   | 
 
 Cuando generes un fichero a3innuva.Importia es importante que lo hagas usando la versión soportada en la suite para garantizar la compatibilidad y que tu información es importada correctamente en la contabilidad.
 
