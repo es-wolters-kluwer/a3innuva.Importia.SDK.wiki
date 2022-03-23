@@ -1,3 +1,4 @@
+* Versión 2.16.1 23/03/2022 : Se quitan operaciones duplicadas para facturas emitidas y recibidas
 * Versión 2.15.0 13/01/2022 : En los datos adicionales, los valores de las propiedades TypeOfDocument y Fundamental (las combos) estaban como unos enumerados y ahora son unos códigos decididos por negocio.
 * Versión 2.14.1 22/12/2021 : Fix validaciones de los datos adicionales de las facturas (Los documentos inicial y final pueden ser nulos).
 * Versión 2.14.0 14/12/2021 : Añadidos los datos adicionales de las facturas.
