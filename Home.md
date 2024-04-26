@@ -17,6 +17,7 @@ El [formato del fichero](https://github.com/es-wolters-kluwer/a3innuva.Importia.
 
 | Framework version| Última versión soportada| Versiones soportadas            |
 | ---------------- |:-----------------------:| :-----------------------------: |
+| .Net 6           | 8.0                     | net8.0                          |
 | .Net 6           | 6.0                     | net6.0                          |
 | .Net 5           | 5.0                     | net5.0                          |
 | .Net Standard    | 2.1                     | netstandard2.0;netstandard2.1   |
@@ -27,10 +28,10 @@ El [formato del fichero](https://github.com/es-wolters-kluwer/a3innuva.Importia.
 
 | Paquete                              | Versión                 | 
 | ------------------------------------ |:-----------------------:| 
-| a3innuva.Importia.SDK.Interfaces     | 2.16.1                   | 
-| a3innuva.Importia.SDK.Implementation | 2.16.1                   | 
-| a3innuva.Importia.SDK.Serialization  | 2.16.1                   | 
-| a3innuva.Importia.SDK.Extensions     | 2.16.1                   | 
+| a3innuva.Importia.SDK.Interfaces     | 2.30.0                   | 
+| a3innuva.Importia.SDK.Implementation | 2.30.0                   | 
+| a3innuva.Importia.SDK.Serialization  | 2.30.0                   | 
+| a3innuva.Importia.SDK.Extensions     | 2.30.0                   | 
 
 Cuando generes un fichero a3innuva.Importia es importante que lo hagas usando la versión soportada en la suite para garantizar la compatibilidad y que tu información es importada correctamente en la contabilidad.
 
