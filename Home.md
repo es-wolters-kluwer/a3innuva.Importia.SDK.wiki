@@ -17,7 +17,8 @@ El [formato del fichero](https://github.com/es-wolters-kluwer/a3innuva.Importia.
 
 | Framework version| Última versión soportada| Versiones soportadas            |
 | ---------------- |:-----------------------:| :-----------------------------: |
-| .Net 6           | 8.0                     | net8.0                          |
+| .Net 9           | 9.0                     | net9.0                          |
+| .Net 8           | 8.0                     | net8.0                          |
 | .Net 6           | 6.0                     | net6.0                          |
 | .Net 5           | 5.0                     | net5.0                          |
 | .Net Standard    | 2.1                     | netstandard2.0;netstandard2.1   |
