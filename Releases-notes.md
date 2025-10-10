@@ -1,3 +1,8 @@
+* Versión 2.42.0 09/10/2025 : Added more properties to Client/Provider migration
+* Versión 2.39.0 23/09/2025 : Added code of new IGIC transaction
+* Versión 2.38.0 06/02/2025 : 🔥 Eliminados el orígen a3asesor nomina
+* Versión 2.35.0 13/01/2025 : 🚀 Añadido soporte para .net9
+* Versión 2.32.0 26/04/2024 : ✨ .net 8 supported
 * Versión 2.31.0 07/02/2024 : Se añaden TaxCodes a los WithHoldings 
 * Versión 2.30.0 14/06/2023 : Se eliminan validaciones de TypeOfTax para factura recibida y emitida
 * Versión 2.29.0 29/03/2023 : Se añaden ValidateDescription & ValidateDuaDocumentId
